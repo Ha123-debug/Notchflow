@@ -1,0 +1,6 @@
+{
+  "name": "NotchFlow — Dynamic Island for Android",
+  "description": "Interactive Android Dynamic Island simulator, punch-hole cutout calibrator, live activity studio, and Jetpack Compose overlay exporter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
